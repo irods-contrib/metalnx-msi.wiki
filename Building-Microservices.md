@@ -3,7 +3,7 @@ This post provides you a guideline on how to build the Metalnx MSI shared object
 # Prerequisites
 
 ### cmake (3.5.0+)
-- You can find instructions on how to install cmake at [cmake.org](https://cmake.org/).
+- Instructions on how to install cmake can be found at [cmake.org](https://cmake.org/).
 - iRODS requires cmake 3.5.0 or newer
 
 ### iRODS 4.2.0+ repositories
@@ -12,7 +12,7 @@ This post provides you a guideline on how to build the Metalnx MSI shared object
 - Follow the instructions at [packages.irods.org](https://packages.irods.org) to configure your repository properly
 
 ### iRODS Binaries
-Make sure you install the following iRODS packages from the iRODS APT/YUM repositories:
+Make sure you install the following iRODS packages from the iRODS `APT`/`YUM` repositories:
 
 - irods-database-plugin-postgres         
 - irods-dev                              
