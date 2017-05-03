@@ -85,7 +85,7 @@ Listing the `build` directory we can see that more files were created:
     drwxr-xr-x  3 test test  4096 May  3 02:29 microservices
     -rw-r--r--  1 test test    64 May  3 02:22 README.md
 
-Now, just run `make` to create the Metalnx microservices:
+Finally, just run `make` to create the Metalnx microservices:
 
     $ make
 
@@ -102,3 +102,5 @@ All microservices will be placed inside the build directory too:
     -rwxr-xr-x  1 test test 143173 May  3 02:36 libmsiobjput_mdvcf.so
     -rwxr-xr-x  1 test test 138695 May  3 02:36 libmsiobjput_populate.so
     ...
+
+That is it. All you have to do now is to copy those shared objects to `/usr/lib/irods/plugins/microservices/`, so iRODS is able to find them.
