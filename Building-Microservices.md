@@ -116,7 +116,10 @@ Between these two variables, only `IRODSVERSION` is required. If `IRODSROOT` is 
 	
 Now, execute the `build.sh` script. **This command must be executed from the source tree root, otherwise it will NOT work**:
 
-    $ IRODSVERSION=4.1.X IRODSROOT=/tmp/irods-packages/4.1.X ./packaging/build.sh      # building MSI against iRODS libs in a different location
-    $ IRODSVERSION=4.1.X ./packaging/build.sh                                           # building MSI against iRODS libs in a standard location
+    $ IRODSVERSION=4.1.X ./packaging/build.sh     
+
+The command above builds the microservices against iRODS libs in a standard location. It is possible to set a different location for the irods libraries. To do that, you just need to speficify the library path on the `IRODSROOT` and the `IRODSVERSION` variable sets the iRODS version.    
+
+    $ IRODSVERSION=4.1.X IRODSROOT=/tmp/irods-packages/4.1.X ./packaging/build.sh                                
 
 Once completed, your resulting package can be found at `<metalnx_msi_root>/linux-X.XX-<arch>/RPMS/<arch>metalnx-msi-plugins-4.1.X-1.X.X-DEV.<arch>.<rpm/deb>`.
