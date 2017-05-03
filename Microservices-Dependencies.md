@@ -2,6 +2,14 @@ This post guides you through dependencies for the Metalnx microservices.
 
 ## Runtime dependencies
 
+### gcc
+Important note: a C++ compiler must be present in the machine you are working on. If you do not have it, you can install it with the following command:
+
+```bash
+$ yum install -y gcc-c++    # CentOS
+$ apt-get install -y g++    # Ubuntu
+```
+
 ### `libxml2` and `libexif`
 
 The `libxml2` package is required for make it possible for the microservices to read *xml* files such as some manifest files for genetic researches. These files usually contain important metadata that can be assigned to project files on an iRODS grid.
@@ -23,12 +31,6 @@ $ sudo apt-get -y install libexif-dev libxml2-dev
 ### `htslib` and `samtools`
 
 The `samtools` library allows Metalnx microservices to get information from `SAM`, `BAM` and `CRAM` files. These libraries binaries are not available on CentOS7 nor Ubuntu 14 offical repositories. It implies that they must be manually compiled, configured and installed.
-
-__Note:__ A C++ compiler must be present in the machine you are working on. If you do not have it, you can install it with the following command:
-```bash
-$ yum install -y gcc-c++    # CentOS
-$ apt-get install -y g++    # Ubuntu
-```
 
 First of all, download the samtools from the official website:
 
