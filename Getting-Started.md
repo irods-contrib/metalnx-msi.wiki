@@ -7,6 +7,8 @@ You do not need to build the microservices manually. We provide both `rpm` and `
 - [RPM](https://bintray.com/metalnx/rpm/download_file?file_path=metalnx-msi-plugins-1.2.0-2.rpm)
 - [DEB](https://bintray.com/metalnx/deb/download_file?file_path=pool%2Fe%2Femc-metalnx-msi%2Fmetalnx-msi-plugins-1.2.0-2.deb)
 
+In case you want older versions of the microservices, all binary packages are hosted at the [Metalnx page](https://bintray.com/metalnx) on Bintray. Click on the links to find older versions of [RPM](https://bintray.com/metalnx/rpm/emc-metalnx-msi) and [DEB](https://bintray.com/metalnx/deb/emc-metalnx-msi) packages.
+
 # Releases
 If you want to know what is new in each relase, check out all releases of this project [here](https://github.com/Metalnx/metalnx-msi/releases).
 
