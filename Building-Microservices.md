@@ -103,4 +103,4 @@ All microservices will be placed inside the build directory too:
     -rwxr-xr-x  1 test test 138695 May  3 02:36 libmsiobjput_populate.so
     ...
 
-That is it. All you have to do now is to copy those shared objects to `/usr/lib/irods/plugins/microservices/`, so iRODS is able to find them.
+All you have to do now is to copy those shared objects to `/usr/lib/irods/plugins/microservices/`, so iRODS is able to find them.
