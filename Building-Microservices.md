@@ -88,7 +88,7 @@ This section explains how to build the Metalnx MSI shared objects for iRODS 4.1.
 
 *Note that newer versions (1.2.0+) of the Metalnx MSI project will only use `cmake` to compile the libraries and create the `RPM` and `DEB` packages. If you use iRODS 4.2.0 or newer, go back to the iRODS 4.2.0 section.*.
 
-#### Building package
+## Building 4.1.X Package
 
 Once the previous requirements are satisfied, you can build the MSI package. The format of the package will depend on which platform you are executing these commands on. 
 
