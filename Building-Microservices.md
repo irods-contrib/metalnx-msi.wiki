@@ -104,7 +104,9 @@ Then you have to make sure your Linux user has execution permission on the `buil
 
     $ chmod u+x packaging/build.sh
 	
-__Note__: This `build` script creates packages according to your OS (*.rpm or *.deb). In order to create `RPMs`, it needs the `rpmbuild` package installed. You can install it by running: `yum install -y rpmbuild`
+__Note__: This `build` script creates packages according to your OS (*.rpm or *.deb). In order to create `RPMs`, it needs the `rpmbuild` package installed. You can install it by running: 
+
+    yum install -y rpmbuild
 
 In order to build the MSI package against different versions of iRODS within the same environment, compilation scripts and `make` files have changed a little. 
 
