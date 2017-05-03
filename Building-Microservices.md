@@ -1,6 +1,6 @@
 This post provides you a guideline on how to build the Metalnx MSI shared objects with `cmake`.
 
-# Prerequisites
+# Dependencies
 
 ### cmake (3.5.0+)
 - Instructions on how to install cmake can be found at [cmake.org](https://cmake.org/).
@@ -31,7 +31,7 @@ The following iRODS packages from the iRODS `APT`/`YUM` repositories should be i
 
 # Clone the Metalnx MSI repository
 
-Before going any further, make sure your dev environment meets all requirements listed on the *Prerequisites* section.
+Before going any further, make sure your dev environment meets all requirements listed on the *Dependencies* section.
 
 Assuming that you have a clean environment, clone the MSI repository:
 
