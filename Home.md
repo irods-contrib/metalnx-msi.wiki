@@ -4,6 +4,6 @@ list of all microservices installed in the grid as well as the MSI package versi
 ## Supported file types
 
 * Image files (JPG, JPEG)
-* [SAM files][samtools] (SAM, BAM, CRAM)
+* SAM, BAM, CRAM
 * Illumina projects (entire Illumina project compressed file)
-* [Variant call files][vcf-files] (VCF)
+* Variant call files (VCF)
