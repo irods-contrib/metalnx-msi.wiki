@@ -86,23 +86,9 @@ All microservices will be placed inside the build directory too:
 Done! We just built the Metalnx microservices from the source code. All you have to do now is to copy those shared objects to `/usr/lib/irods/plugins/microservices/`, so iRODS is able to find them.
 
 # iRODS 4.1.X
-This section explains how to build the Metalnx MSI shared objects for iRODS 4.1.X. 
+This section explains how to build the Metalnx MSI shared objects for iRODS 4.1.X. Make sure your dev environment meets all requirements listed on the [Microservices Dependencies](https://github.com/Metalnx/metalnx-msi/wiki/Microservices-Dependencies) post.
 
 *Note that newer versions (1.2.0+) of the Metalnx MSI project will only use `cmake` to compile the libraries and create the `RPM` and `DEB` packages. If you use iRODS 4.2.0 or newer, go back to the iRODS 4.2.0 section.*.
-
-### Dependencies
-
-In order to allow iRODS and Metalnx to understand `BAM`, `SAM`, `CRAM`, `VCF` and `Illumina` project manifest file formats, you must install additional libraries: `HTSlib`, `samtools` and the `irods-dev` package.
-
-On DEB-based or RPM-based systems, you will need the basic development tools in order to download, compile and install samtools (C++ compiler, make):
-
-    $ wget https://github.com/samtools/samtools/releases/download/1.3.1/samtools-1.3.1.tar.bz2
-    $ tar -xvf samtools-1.3.1.tar.bz2											  
-    $ cd samtools-1.3.1
-    $ ./configure --without-curses
-    $ make
-    $ sudo make install
-    $ sudo cp *.h /usr/local/include/
 
 #### Building package
 
