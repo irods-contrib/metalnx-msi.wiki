@@ -18,7 +18,8 @@ Assuming that you have a clean environment, clone the MSI repository:
 *Note that versions of the MSI project prior to 1.2.0 still use the old iRODS compilation pipeline. If you want to build the microservices for iRODS 4.2.0+, make sure you upgrade your repository to the version 1.2.0+.*
 
 So, if you `cd` into `metalnx-msi`, you should see:
-
+    
+    $ cd ~/metalnx-msi
     $ ls -la
     drwxr-xr-x  2 test test  4096 May  3 02:08 build
     -rw-r--r--  1 test test  4748 May  3 02:08 CMakeLists.txt
