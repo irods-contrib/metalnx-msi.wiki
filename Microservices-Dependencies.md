@@ -81,8 +81,9 @@ Those are all dependencies required for the Metalnx microservices to work at run
 This section walks you trough all steps you have to make in order to **compile** the Metalnx microservices. ***The following steps are not required if you are only using the microservices out of the `RPM` or `DEB` packages.***
 
 ### cmake (3.5.0+)
-- Instructions on how to install cmake can be found at [cmake.org](https://cmake.org/).
+- `cmake` is only required if you are building microservices for iRODS 4.2.0+
 - iRODS 4.2.0+ requires cmake 3.5.0 or newer
+- Instructions on how to install cmake can be found at [cmake.org](https://cmake.org/)
 
 ### iRODS 4.2.0+ repositories
 - Make sure you have you package repository properly set to download iRODS binaries
