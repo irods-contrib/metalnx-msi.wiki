@@ -8,7 +8,7 @@ This post provides you a guideline on how to build the Metalnx MSI shared object
 
 ### iRODS 4.2.0+ repositories
 - Make sure you have you package repository properly set to download iRODS binaries
-- The latest packages can be downloaded from the iRODS APT and YUM repositories 
+- The latest packages can be downloaded from the iRODS `APT` and `YUM` repositories 
 - Follow the instructions at [packages.irods.org](https://packages.irods.org) to configure your repository properly
 
 ### iRODS Binaries
