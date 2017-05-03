@@ -36,13 +36,13 @@ So, if you `cd` into `metalnx-msi`, you should see:
 
 ## Build with `cmake`
 
-Now that you have all dependencies installed and the latest version of the repository, it is very simple to build the shared objects. The `build` directory is where all microservices can be found after compiling the code. It keeps things separated from the rest of the repository.
+Now that you have all dependencies installed and the latest version of the repository, it is very simple to build the shared objects. The `build` directory is where all microservices can be found after compiling the code.
 
     $ cd build/
     $ ls -la
     -rw-r--r-- 1 test test   64 May  3 02:22 README.md
 
-As you can see from the commands above, the build folder contains only a single `README` file. Let's run `cmake` and see what happens.
+As you can see from the commands above, the build folder initially contains only a single `README` file. Let's run `cmake` and see what happens.
 
     $ cmake ..
 
