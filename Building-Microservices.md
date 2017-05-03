@@ -88,36 +88,12 @@ This section explains how to build the Metalnx MSI shared objects for iRODS 4.1.
 
 *Note that newer versions (1.2.0+) of the Metalnx MSI project will only use `cmake` to compile the libraries and create the `RPM` and `DEB` packages. If you use iRODS 4.2.0 or newer, go back to the iRODS 4.2.0 section.*.
 
-## Building 4.1.X Package
+## Build
+To create the shared objects for iRODS 4.1.X make sure you have the 1.1.0 version of the Metalnx MSI project. Newer versions of the code have a new compilation pipeline using `cmake`.
 
-Once the previous requirements are satisfied, you can build the MSI package. The format of the package will depend on which platform you are executing these commands on. 
+So, in order to build all `*.so`, just run:
 
-That happens because the Metalnx MSI packing system is based on EPM (Enterprise Package Manager), which is part of the iRODS compilation pipeline. The EPM automatically manages the package creation depending on which platform it is running on.
+    $ cd ~/metalnx-msi
+    $ make
 
-The first step is make sure you have the `metalnx-msi` sources downloaded and a terminal session opened on the source tree root:
-
-    $ cd metalnx-msi
-	
-Then you have to make sure your Linux user has execution permission on the `build.sh` script:
-
-    $ chmod u+x packaging/build.sh
-	
-__Note__: This `build` script creates packages according to your OS (*.rpm or *.deb). In order to create `RPMs`, it needs the `rpmbuild` package installed. You can install it by running: 
-
-    yum install -y rpmbuild
-
-In order to build the MSI package against different versions of iRODS within the same environment, compilation scripts and `make` files have changed a little. 
-
-The MSI package compilation pipeline now relies on two environment variables that tell which iRODS version you are building the package against and where the iRODS libraries are. Those two variables are `IRODSROOT` and `IRODSVERSION`.
-
-Between these two variables, only `IRODSVERSION` is required. If `IRODSROOT` is not set, the compilation scripts will look for the iRODS libraries under `/usr/include/irods/` as before.
-	
-Now, execute the `build.sh` script. **This command must be executed from the source tree root, otherwise it will NOT work**:
-
-    $ IRODSVERSION=4.1.X ./packaging/build.sh     
-
-The command above builds the microservices against iRODS libs in a standard location. It is possible to set a different location for the irods libraries. To do that, you just need to speficify the library path on the `IRODSROOT` and the `IRODSVERSION` variable sets the iRODS version.    
-
-    $ IRODSVERSION=4.1.X IRODSROOT=/tmp/irods-packages/4.1.X ./packaging/build.sh                                
-
-Once completed, your resulting package can be found at `<metalnx_msi_root>/linux-X.XX-<arch>/RPMS/<arch>metalnx-msi-plugins-4.1.X-1.X.X-DEV.<arch>.<rpm/deb>`.
+`make` will create all shared objects in the `metalnx-msi` directory. All you have to do is to copy them into `/var/lib/irods/plugins/microservices`, so iRODS is able to find them.
