@@ -2,7 +2,7 @@ This post guides you through dependencies for the Metalnx microservices.
 
 ## Runtime dependencies
 
-### gcc
+### `gcc`
 Important note: a C++ compiler must be present in the machine you are working on. If you do not have it, you can install it with the following command:
 
 ```bash
