@@ -1,7 +1,7 @@
 This post provides you a guideline on how to package the Metalnx microservices into `RPM` and `DEB` packages.
 
 ### Compilation
-Before start packaging anything, make sure you have the Metalnx shared objects available. For more information about compiling microservices, check out the **Build Microservices** post in this Wiki.
+Before start packaging anything, make sure you have the Metalnx shared objects available. For more information about compiling microservices, check out the [Build Microservices](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices) post in this Wiki.
 
 ### make package
 Next, it is necessary to create additional files that will be used to create both the `RPM` and `DEB` packages. To do that, run:
