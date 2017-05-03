@@ -83,7 +83,7 @@ All microservices will be placed inside the build directory too:
     -rwxr-xr-x  1 test test 138695 May  3 02:36 libmsiobjput_populate.so
     ...
 
-All you have to do now is to copy those shared objects to `/usr/lib/irods/plugins/microservices/`, so iRODS is able to find them.
+Done! We just built the Metalnx microservices from the source code. All you have to do now is to copy those shared objects to `/usr/lib/irods/plugins/microservices/`, so iRODS is able to find them.
 
 # iRODS 4.1.X
 This section explains how to build the Metalnx MSI shared objects for iRODS 4.1.X. 
