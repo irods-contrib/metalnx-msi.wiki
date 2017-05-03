@@ -8,7 +8,7 @@
          - [iRODS 4.2.0 Repositories](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#irods-420-repositories)
          - [iRODS Binaries](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#irods-binaries)
 - [Building Microservices](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices)
+   - [Clone MSI Repository](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices#clone-the-metalnx-msi-repository)
    - [iRODS 4.2.0+](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices#irods-420)
-       - [Clone MSI Repository](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices#clone-the-metalnx-msi-repository)
        - [Build with CMake](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices#build-with-cmake)
    - [iRODS 4.1.X](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices#irods-41x)
