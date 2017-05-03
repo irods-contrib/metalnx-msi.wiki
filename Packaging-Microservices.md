@@ -17,10 +17,22 @@ Those two files contain the proper directory structure for unpacking.
 
 ### cpack
 
-For more information, check out [CMake: Packaging With CPack](https://cmake.org/Wiki/CMake:Packaging_With_CPack).
+CPack is a cross-platform software packaging tool. It uses the generators concept from CMake, to abstract package generation on specific platforms. For more information, check out [CMake: Packaging With CPack](https://cmake.org/Wiki/CMake:Packaging_With_CPack).
+
+Finally, let's create the packages. The last step is to run `cpack -G <package>` where `<package>` is replaced by `RPM` and `DEB`.
 
 #### RPM
+The following command will create the `RPM` package with the Metalnx microservices.
+
     $ cpack -G RPM
 
+After running the above command, `cpack` will display the following message at the end: `CPack: - package: /test/metalnx-msi/build/metalnx-msi-plugins-1.2.*-.rpm generated.`
+
 #### DEB
+The following command will create the `DEB` package with the Metalnx microservices.
+
     $ cpack -G DEB
+
+After running the above command, `cpack` will display the following message at the end: `CPack: - package: /test/metalnx-msi/build/metalnx-msi-plugins-1.2.*-.deb generated.`
+
+As a result, you will have the corresponding package inside the build directory.
