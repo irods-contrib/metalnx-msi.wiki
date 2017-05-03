@@ -1,12 +1,11 @@
 # Before Installation
 Make sure your system has all dependencies necessary for the Metalnx MSI package to work. For more information about it, check out the [Dependencies](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies) section on our Wiki.
 
-# Binary Packages
-You do not need to build the microservices manually. We provide both `rpm` and `deb` packages for you to install them very easily. All packages are hosted at Bintray.
+# Download Binary Packages
+You do not need to build the microservices manually. We provide both `rpm` and `deb` packages for you to install them very easily:
 
-## Packages
-[RPM](https://bintray.com/metalnx/rpm/download_file?file_path=metalnx-msi-plugins-1.2.0-2.rpm)
-[DEB](https://bintray.com/metalnx/deb/download_file?file_path=pool%2Fe%2Femc-metalnx-msi%2Fmetalnx-msi-plugins-1.2.0-2.deb)
+- [RPM](https://bintray.com/metalnx/rpm/download_file?file_path=metalnx-msi-plugins-1.2.0-2.rpm)
+- [DEB](https://bintray.com/metalnx/deb/download_file?file_path=pool%2Fe%2Femc-metalnx-msi%2Fmetalnx-msi-plugins-1.2.0-2.deb)
 
 # Releases
 If you want to know what is new in each relase, check out all releases of this project [here](https://github.com/Metalnx/metalnx-msi/releases).
