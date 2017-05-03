@@ -16,7 +16,7 @@
    - [Compilation](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#compilation)
    - [iRODS 4.2.0+](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#irods-420)
        - [make package](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#make-package)
-       - [make package](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#cpack)
+       - [CPack](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#cpack)
            - [RPM](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#rpm)
            - [DEB](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#deb)
    - [iRODS 4.1.X](https://github.com/Metalnx/metalnx-msi/wiki/Packaging-Microservices#irods-41x)
