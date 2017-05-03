@@ -29,6 +29,81 @@ The following iRODS packages from the iRODS `APT`/`YUM` repositories should be i
 
 *On Ubuntu, for instance, you can find the iRODS packages available for download by running* `apt-cache search irods`. *On CentOS, you can do the same by running* `yum search irods`.
 
+### `libxml2` and `libexif`
+
+The `libxml2` package is required for make it possible for the microservices to read *xml* files such as some manifest files for genetic researches. These files usually contain important metadata that can be assigned to project files on an iRODS grid.
+
+Image files also contain metadata that can be extracted and assigned to the original file residing inside an iRODS grid. Image metadata are standardized by the [EXIF][exif-info] model. The `libexif` library provides a way of extracting this information from files.
+
+Both libraries are available on official repositories for CentOS7 and Ubuntu 14. On CentOS7 they can be installed with the following command:
+
+```bash
+$ sudo yum install -y libexif-devel libxml2-devel
+```
+
+On Ubuntu the same can be achieved with:
+
+```bash
+$ sudo apt-get -y install libexif-dev libxml2-dev
+```
+
+### `htslib` and `samtools`
+
+The `samtools` library allows Metalnx microservices to get information from `SAM`, `BAM` and `CRAM` files. These libraries binaries are not available on CentOS7 nor Ubuntu 14 offical repositories. It implies that they must be manually compiled, configured and installed.
+
+__Note:__ A C++ compiler must be present in the machine you are working on. If you do not have it, you can install it with the following command:
+```bash
+$ yum install -y gcc-c++    # CentOS
+$ apt-get install -y g++    # Ubuntu
+```
+
+First of all, download the samtools from the official website:
+
+```bash
+$ wget https://github.com/samtools/samtools/releases/download/1.3.1/samtools-1.3.1.tar.bz2
+```
+
+Unzip it:
+
+```bash
+$ tar -xvf samtools-1.3.1.tar.bz2 
+```
+
+Inside the `samtools-1.3.1` folder, there is also the `htslib-1.3.1` source code. It means that you won't need to download the htslib separately.
+
+Go inside the `htslib-1.3.1` directory and build the source files:
+
+```bash
+$ ./configure
+$ make
+$ sudo make install
+```
+
+The default installation process of the `htslib` copies the shared object `libhts.so.1.3.1` to the `/usr/local/lib` directory which is not the default search location for libraries. We need to configure linker to look for it on its installation path. To do so, use the following commands:
+
+```bash
+$ echo "/usr/local/lib" > /etc/ld.so.conf.d/htslib.conf
+$ sudo ldconfig
+```
+
+To confirm that the operation was successfully executed:
+
+```bash
+$ sudo ldconfig -p | grep hts
+        libhts.so.1 (libc6,x86-64) => /usr/local/lib/libhts.so.1
+        libhts.so (libc6,x86-64) => /usr/local/lib/libhts.so
+```
+
+The next step is to install the `samtools` files. The installation is pretty straightforward:
+
+```bash
+$ cd ~/samtools-1.3.1
+$ ./configure --without-curses
+$ make
+$ sudo make install
+$ sudo cp *.h /usr/local/include/
+```
+
 # Clone the Metalnx MSI repository
 
 Before going any further, make sure your dev environment meets all requirements listed on the *Dependencies* section.
