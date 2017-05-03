@@ -1,4 +1,4 @@
-This post provides you a guideline on how to build the Metalnx MSI shared objects with `cmake`.
+This post provides you a guideline on how to build the Metalnx MSI shared objects with `cmake` for iRODS 4.2.0+.
 
 # Dependencies
 
