@@ -27,7 +27,7 @@ The following iRODS packages from the iRODS `APT`/`YUM` repositories should be i
 - irods-runtime                          
 - irods-server
 
-*On Ubuntu, for instance, you can find the iRODS packages available for download by running* `apt-cache search irods`.
+*On Ubuntu, for instance, you can find the iRODS packages available for download by running* `apt-cache search irods`. *On CentOS, you can do the same by running* `yum search irods`.
 
 # Clone the Metalnx MSI repository
 
