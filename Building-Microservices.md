@@ -36,7 +36,7 @@ So, if you `cd` into `metalnx-msi`, you should see:
 
 ## Build with `cmake`
 
-Now that you have all dependencies installed and the latest version of the repository, it is very simple to build the shared objects. The `build` directory is where all microservices and all files generated after compiling the code. It keeps things separated from the rest of the repository.
+Now that you have all dependencies installed and the latest version of the repository, it is very simple to build the shared objects. The `build` directory is where all microservices can be found after compiling the code. It keeps things separated from the rest of the repository.
 
     $ cd build/
     $ ls -la
