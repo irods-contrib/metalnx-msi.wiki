@@ -114,9 +114,7 @@ The MSI package compilation pipeline now relies on two environment variables tha
 
 Between these two variables, only `IRODSVERSION` is required. If `IRODSROOT` is not set, the compilation scripts will look for the iRODS libraries under `/usr/include/irods/` as before.
 	
-Now, execute the `build.sh` script:
-
-**NOTE:** This command must be executed from the source tree root, otherwise it will NOT work.":
+Now, execute the `build.sh` script. **This command must be executed from the source tree root, otherwise it will NOT work**:
 
     $ IRODSVERSION=4.1.X IRODSROOT=/tmp/irods-packages/4.1.X ./packaging/build.sh      # building MSI against iRODS libs in a different location
     $ IRODSVERSION=4.1.X ./packaging/build.sh                                           # building MSI against iRODS libs in a standard location
