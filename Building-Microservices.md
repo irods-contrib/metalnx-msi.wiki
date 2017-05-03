@@ -48,7 +48,7 @@ As you can see from the commands above, the build folder initially contains only
 
 The command above generates native makefiles depending on your platform. The `..` parameter tells `cmake` where to find the `CMakeLists.txt` file that specifies all compilation parameters. 
 
-After running the `cmake` command, you will see lots of compilation logs on the screen. At the end of this process, you should see the message: `Build files have been written to: /home/test/metalnx-msi/build`.
+After running the `cmake` command, lots of logs will show up on the screen. At the end of this process, the following message should be displayed: `Build files have been written to: /home/test/metalnx-msi/build`.
 
 Listing the `build` directory we can see that more files were created:
 
