@@ -19,6 +19,7 @@ Assuming that you have a clean environment, clone the MSI repository:
 
 So, if you `cd` into `metalnx-msi`, you should see:
 
+    $ ls -la
     drwxr-xr-x  2 test test  4096 May  3 02:08 build
     -rw-r--r--  1 test test  4748 May  3 02:08 CMakeLists.txt
     drwxr-xr-x  3 test test  4096 May  3 02:08 docs
