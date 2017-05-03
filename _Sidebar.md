@@ -1,3 +1,4 @@
+- [Home](https://github.com/Metalnx/metalnx-msi/wiki)
 - [Dependencies](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies)
     - [GCC](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#gcc)
     - [libxml2-and-libexif](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#libxml2-and-libexif)
