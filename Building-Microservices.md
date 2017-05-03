@@ -9,7 +9,7 @@ This section explains how to build the Metalnx microservices with `cmake` for iR
 
 ## Clone the Metalnx MSI repository
 
-Before going any further, make sure your dev environment meets all requirements listed on the *Dependencies* section.
+Make sure your dev environment meets all requirements listed on the [Microservices Dependencies](https://github.com/Metalnx/metalnx-msi/wiki/Microservices-Dependencies) post.
 
 Assuming that you have a clean environment, clone the MSI repository:
 
