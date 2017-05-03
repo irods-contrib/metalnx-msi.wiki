@@ -12,7 +12,7 @@ This post provides you a guideline on how to build the Metalnx MSI shared object
 - Follow the instructions at [packages.irods.org](https://packages.irods.org) to configure your repository properly
 
 ### iRODS Binaries
-Make sure you install the following iRODS packages from the iRODS `APT`/`YUM` repositories:
+The following iRODS packages from the iRODS `APT`/`YUM` repositories should be installed:
 
 - irods-database-plugin-postgres         
 - irods-dev                              
