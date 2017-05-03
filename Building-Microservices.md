@@ -52,3 +52,53 @@ So, if you `cd` into `metalnx-msi`, you should see:
     drwxr-xr-x  4 test test  4096 May  3 02:08 tests
     -rw-r--r--  1 test test    75 May  3 02:08 VERSION
 
+# Build
+
+Now that you have all dependencies installed and the latest version of the repository, it is very simple to build the shared objects.
+
+The `build` directory will be used to build all microservices and keep the files generated after compiling the code separated from the rest of the repository files.
+
+    $ cd build/
+    $ ls -la
+    -rw-r--r-- 1 test test   64 May  3 02:22 README.md
+
+As you can see from the commands above, the build folder contains only a single `README` file. Let's run `cmake` and see what happens.
+
+    $ cmake ..
+
+The command above generates native makefiles depending on your platform. The `..` parameter tells `cmake` where to find the `CMakeLists.txt` file that specifies all compilation parameters. 
+
+After running the `cmake` command, you will see lots of compilation logs on the screen. At the end of this process, you should see the message: `Build files have been written to: /root/metalnx-msi/build`.
+
+Listing the `build` directory we can see that more files were created:
+
+    $ ls -la
+    total 84
+    drwxr-xr-x  4 test test  4096 May  3 02:29 .
+    drwxr-xr-x  8 test test  4096 May  3 02:22 ..
+    -rw-r--r--  1 test test 15308 May  3 02:29 CMakeCache.txt
+    drwxr-xr-x 12 test test  4096 May  3 02:29 CMakeFiles
+    -rw-r--r--  1 test test  6903 May  3 02:29 cmake_install.cmake
+    -rw-r--r--  1 test test  4663 May  3 02:29 CPackConfig.cmake
+    -rw-r--r--  1 test test  5102 May  3 02:29 CPackSourceConfig.cmake
+    -rw-r--r--  1 test test 24172 May  3 02:29 Makefile
+    drwxr-xr-x  3 test test  4096 May  3 02:29 microservices
+    -rw-r--r--  1 test test    64 May  3 02:22 README.md
+
+Now, just run `make` to create the Metalnx microservices:
+
+    $ make
+
+All microservices will be placed inside the build directory too:
+
+    $ ls -la
+    ...
+    -rwxr-xr-x  1 test test 186193 May  3 02:36 libmsiget_illumina_meta.so
+    -rwxr-xr-x  1 test test 172724 May  3 02:36 libmsiobjget_microservices.so
+    -rwxr-xr-x  1 test test 138499 May  3 02:36 libmsiobjget_version.so
+    -rwxr-xr-x  1 test test 143274 May  3 02:36 libmsiobjjpeg_extract.so
+    -rwxr-xr-x  1 test test 143032 May  3 02:36 libmsiobjput_mdbam.so
+    -rwxr-xr-x  1 test test 143626 May  3 02:36 libmsiobjput_mdmanifest.so
+    -rwxr-xr-x  1 test test 143173 May  3 02:36 libmsiobjput_mdvcf.so
+    -rwxr-xr-x  1 test test 138695 May  3 02:36 libmsiobjput_populate.so
+    ...
