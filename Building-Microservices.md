@@ -4,7 +4,7 @@ This post provides you a guideline on how to build the Metalnx MSI shared object
 
 ### cmake (3.5.0+)
 - Instructions on how to install cmake can be found at [cmake.org](https://cmake.org/).
-- iRODS requires cmake 3.5.0 or newer
+- iRODS 4.2.0+ requires cmake 3.5.0 or newer
 
 ### iRODS 4.2.0+ repositories
 - Make sure you have you package repository properly set to download iRODS binaries
