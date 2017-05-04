@@ -1,5 +1,7 @@
 This post guides you through the Metalnx MSI compilation pipeline for iRODS 4.2.0+ and 4.1.X. It explains how to build Metalnx MSI from scratch for both versions of iRODS.
 
+**If you have already installed Metalnx microservices following the [Getting Started](https://github.com/Metalnx/metalnx-msi/wiki/Getting-Started) notes, this step is not required.**
+
 Before you dig deeper into building all microservices from scratch, make sure you have all dependencies installed in your system. For more information about the dependecies required by Metalnx, check out the [Dependencies](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies) post.
 
 # Clone the Metalnx MSI repository
