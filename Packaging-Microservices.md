@@ -1,7 +1,7 @@
 This post provides you a guideline on how to package the Metalnx microservices into `RPM` and `DEB` packages.
 
 # Compilation
-Before start packaging anything, make sure you have the Metalnx shared objects available. For more information about compiling microservices, check out the [Build Microservices](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices) post in this Wiki.
+Before start packaging anything, make sure you have the Metalnx shared objects available. For more information about compiling microservices, check out the [Building Microservices](https://github.com/Metalnx/metalnx-msi/wiki/Building-Microservices) post in this Wiki.
 
 # iRODS 4.2.0+
 
