@@ -3,6 +3,7 @@
     - [GCC](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#gcc)
     - [libxml2 and libexif](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#libxml2-and-libexif)
     - [htslib and samtools](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#htslib-and-samtools)
+    - [RapidJSON](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#rapidjson)
     - [Build Dependencies](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#build-dependencies)
          - [CMake](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#cmake-350)
          - [iRODS 4.2.0 Repositories](https://github.com/Metalnx/metalnx-msi/wiki/Dependencies#irods-420-repositories)
