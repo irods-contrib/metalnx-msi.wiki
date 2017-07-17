@@ -77,6 +77,19 @@ $ sudo cp *.h /usr/local/include/
 ```
 Those are all dependencies required for the Metalnx microservices to work at runtime.
 
+### `rapidjson`
+
+The Metalnx microservices also depend on the Rapid JSON library in order to do manipulate JSON. For more information about Rapid JSON, check out [rapidjson.org](http://rapidjson.org/).
+
+
+#### Ubuntu
+
+    $ sudo apt-get install rapidjson-dev
+
+#### CentOS
+
+You can find instructions on how to install the RapidJson RPM package at [centos.pkgs.org](https://centos.pkgs.org/7/epel-x86_64/rapidjson-devel-1.1.0-2.el7.noarch.rpm.html).
+
 ## Build dependencies
 This section walks you trough all steps you have to make in order to **compile** the Metalnx microservices. ***The following steps are not required if you are only using the microservices out of the `RPM` or `DEB` packages.***
 
