@@ -79,6 +79,8 @@ Those are all dependencies required for the Metalnx microservices to work at run
 
 ### `rapidjson`
 
+RapidJSON is required for the version **1.3.0+** of the Metalnx Microservices package.
+
 The Metalnx microservices also depend on the Rapid JSON library in order to do manipulate JSON. For more information about Rapid JSON, check out [rapidjson.org](http://rapidjson.org/).
 
 
