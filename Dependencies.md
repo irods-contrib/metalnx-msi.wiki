@@ -84,7 +84,7 @@ The Metalnx microservices also depend on the Rapid JSON library in order to do m
 
 #### Ubuntu
 
-First of all, add the following repository into the '/etc/apt/sources.list' file:
+First of all, add the following repository into the `/etc/apt/sources.list` file:
     
     deb http://us.archive.ubuntu.com/ubuntu vivid main universe
 
