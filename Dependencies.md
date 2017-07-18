@@ -90,6 +90,7 @@ First of all, add the following repository into the `/etc/apt/sources.list` file
 
 Then, 
 
+    $ sudo apt-get update
     $ sudo apt-get install rapidjson-dev
 
 #### CentOS
